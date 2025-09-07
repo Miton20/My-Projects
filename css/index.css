@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.navbar {
+  @apply text-gray-600 hover:text-blue-500 transition-colors duration-300;
+}
+.icon {
+  @apply hidden lg:block text-gray-600 transform duration-300 hover:text-blue-500 text-2xl cursor-pointer px-2;
+}
+.card_btn {
+  @apply bg-blue-600 text-white px-3 py-1 md:px-4 md:py-2 rounded-full text-xs md:text-sm hover:bg-blue-700 transition-colors duration-300;
+}
+.main_card {
+  @apply bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden;
+}
